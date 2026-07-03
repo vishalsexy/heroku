@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0d0b1a" />
+  <title>Hamari Kahaani — Vishal & Sneha</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❤️</text></svg>" />
+</head>
+<body>
+  <!-- Letterbox frame that keeps a strict 16:9 stage centered on any screen -->
+  <div id="stage">
+    <canvas id="game" width="1280" height="720"></canvas>
+
+    <!-- DOM overlays layered above the canvas (galleries, videos, HUD text) -->
+    <div id="overlay"></div>
+
+    <!-- Start gate: browsers require a user gesture before audio can play -->
+    <div id="tap-to-start">
+      <div class="ttx-inner">
+        <div class="ttx-heart">❤</div>
+        <h1>Hamari Kahaani</h1>
+        <p class="ttx-sub">The story of Vishal &amp; Sneha</p>
+        <button id="start-btn">Begin our story</button>
+        <p class="ttx-hint">Best experienced with sound on 🎧</p>
+      </div>
+    </div>
+
+    <!-- Loading indicator shown while assets are fetched -->
+    <div id="loader" hidden>
+      <div class="loader-ring"></div>
+      <div class="loader-text">Loading our memories…</div>
+    </div>
+  </div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

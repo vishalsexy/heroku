@@ -1,0 +1,15 @@
+{
+  "name": "hamari-kahaani",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hamari Kahaani — an interactive love-story experience for Vishal & Sneha",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {},
+  "license": "UNLICENSED"
+}
